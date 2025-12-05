@@ -1,0 +1,96 @@
+* {
+    font-family: "JetBrains Mono Nerd Font", "FontAwesome", "Roboto", sans-serif;
+    font-size: 11px;
+    min-height: 0;
+}
+
+window#waybar {
+    background-color: #000000;
+    color: #ffffff;
+    transition-property: background-color;
+    transition-duration: .5s;
+    border-bottom: 1px solid #1a1a1a;
+}
+
+window#waybar.hidden {
+    opacity: 0.2;
+}
+
+/* Workspaces */
+#workspaces button {
+    padding: 0 5px;
+    background-color: transparent;
+    color: #888888;
+    border-radius: 0;
+    margin: 0;
+    min-height: 0; /* Changed to 0 to allow the bar to shrink */
+}
+
+#workspaces button:hover {
+    background: #1a1a1a;
+    color: #ffffff;
+}
+
+#workspaces button.focused {
+    background-color: #333333;
+    color: #ffffff;
+    font-weight: bold;
+}
+
+#workspaces button.urgent {
+    background-color: #333333;
+    color: #ff5555;
+    border-top: 2px solid #ff5555;
+}
+
+/* Modules generic style */
+#clock,
+#network,
+#pulseaudio, /* Updated to match the JSON module name */
+#tray,
+#mode {
+    padding: 0 8px;
+    margin: 0 2px;
+    border-radius: 4px;
+    font-weight: bold;
+    min-height: 0; /* Ensure module fits inside 20px bar */
+}
+
+/* Center Clock */
+#clock {
+    background-color: #1a1a1a;
+    color: #ffffff;
+}
+
+/* Right Modules */
+#network {
+    background-color: #1a1a1a;
+    color: #ffffff;
+}
+
+#network.disconnected {
+    background-color: #1a1a1a;
+    color: #ff5555;
+}
+
+#pulseaudio { /* Updated from #wireplumber */
+    background-color: #1a1a1a;
+    color: #ffffff;
+}
+
+#pulseaudio.muted { /* Updated from #wireplumber.muted */
+    background-color: #1a1a1a;
+    color: #777777;
+}
+
+#tray {
+    background-color: #000000;
+    border: 1px solid #333333;
+    margin: 0 5px;
+}
+
+/* Sway Mode (Resize/etc) */
+#mode {
+    background-color: #333333;
+    color: #ffffff;
+}
